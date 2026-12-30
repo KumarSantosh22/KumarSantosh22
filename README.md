@@ -112,7 +112,7 @@ Building intelligent, production-oriented AI solutions by combining enterprise s
 
 ## 🎬 Visit My Portfolio
 
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devsantosh.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://engineersantosh.netlify.app)
 
 ---
 
